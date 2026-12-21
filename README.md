@@ -36,6 +36,19 @@ The mod's source code is not public.
 
 The full list is on the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak), and every mechanic is explained in the [docs](docs/).
 
+## Screenshots
+
+| | |
+|---|---|
+| ![A town street at dusk](assets/screenshots/town-street-dusk.png) | ![Nightfall at the crossroads](assets/screenshots/crossroads-at-nightfall.png) |
+| A town street at dusk | Nightfall at the crossroads |
+| ![The Hivehead outside its lair](assets/screenshots/hivehead-lair.png) | ![The Broodknot at its nest](assets/screenshots/broodknot-nest.png) |
+| The Hivehead outside its lair in Scorched Earth | The Broodknot at its nest |
+| ![An overgrown house](assets/screenshots/overgrown-house.png) | ![The containment complex](assets/screenshots/containment-complex.png) |
+| Shufflers and a Lurker at an overgrown house | The containment complex |
+| ![Radiation in a hot zone](assets/screenshots/radiation-hud.png) | |
+| Radiation near a CORE cache: green hearts and the dose gauge | |
+
 ## Requirements
 
 | | |
