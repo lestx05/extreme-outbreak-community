@@ -1,0 +1,86 @@
+name: Bug report
+description: Something in Extreme Outbreak doesn't work, or the game crashes.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please [search existing issues](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue) first.
+        Logs can contain your username, file paths and server addresses: check them before posting.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Extreme Outbreak version
+      description: The version in the file name, for example 0.3.23.
+      placeholder: 0.3.23
+    validations:
+      required: true
+  - type: input
+    id: neoforge-version
+    attributes:
+      label: NeoForge version
+      placeholder: 21.1.250
+    validations:
+      required: true
+  - type: dropdown
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      options:
+        - "1.21.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where does it happen?
+      options:
+        - Single player
+        - Dedicated server
+        - LAN or open-to-LAN world
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: A short description of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Starting from a new world if you can.
+      placeholder: |
+        1. Create a new survival world
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected to happen
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash report or log
+      description: |
+        Upload `crash-reports/crash-....txt` or `logs/latest.log` to [mclo.gs](https://mclo.gs/) and paste the link.
+        Remove anything private from it first.
+      placeholder: https://mclo.gs/...
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video
+      description: Drag images or a video here if they help.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods installed
+      description: A list of your other mods, or "none". A modpack name and version is fine too.
+    validations:
+      required: true

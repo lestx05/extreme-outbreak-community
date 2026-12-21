@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest a change or an addition to Extreme Outbreak.
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check [open suggestions](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue+label%3Aenhancement) first;
+        if yours is there, add a thumbs-up reaction to it instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened in your game
+      description: The situation that made you want this. "I had no way to..." or "It felt wrong when...".
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your idea
+      description: What you'd like to see, described from a player's point of view.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Other ways it could work
+      description: Anything else you considered, or how you get by without it today.
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Other games or mods that do something similar, or pictures that show what you mean.

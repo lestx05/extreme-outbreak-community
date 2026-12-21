@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download Extreme Outbreak
+    url: https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak
+    about: Official files are only on CurseForge.
+  - name: Documentation and FAQ
+    url: https://github.com/lestx05/extreme-outbreak-community/tree/main/docs
+    about: Installation, configuration, compatibility and answers to common questions.

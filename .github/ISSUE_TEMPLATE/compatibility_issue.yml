@@ -1,0 +1,67 @@
+name: Compatibility report
+description: Extreme Outbreak misbehaves or crashes together with another mod.
+labels: ["compatibility", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The most useful report comes from a new instance with only NeoForge, Extreme Outbreak and the other mod.
+        Logs can contain your username, file paths and server addresses: check them before posting.
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Conflicting mods
+      description: Name and exact version of each mod involved.
+      placeholder: |
+        Some Mod 2.3.1
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Extreme Outbreak version
+      placeholder: 0.3.23
+    validations:
+      required: true
+  - type: input
+    id: neoforge-version
+    attributes:
+      label: NeoForge version
+      placeholder: 21.1.250
+    validations:
+      required: true
+  - type: dropdown
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      options:
+        - "1.21.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: minimal
+    attributes:
+      label: Did you test with only these mods?
+      options:
+        - Yes, it happens with only NeoForge, Extreme Outbreak and the mods above
+        - No, only in my full mod list or modpack
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happens
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash report or log
+      description: Upload it to [mclo.gs](https://mclo.gs/) and paste the link.
+      placeholder: https://mclo.gs/...
