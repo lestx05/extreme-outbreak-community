@@ -1,11 +1,19 @@
 # Changelog
 
-Changes to Extreme Outbreak that players will notice. Files are on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files).
+Changes players will notice. Files are on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files).
 
-## Unreleased
+## 0.3.23
 
-Extreme Outbreak 0.3.x replaces Dead Out on this CurseForge project. The first Extreme Outbreak file has not been
-uploaded yet. It will be an alpha for Minecraft 1.21.1 on NeoForge.
+First release of Extreme Outbreak for Minecraft 1.21.1 on NeoForge.
 
-Extreme Outbreak uses a new mod id, `extreme_outbreak`. Worlds made with Dead Out, or with versions before 0.3.0, don't
-keep the mod's blocks, items, mobs or saved progress. Start a new world.
+- Infected that come to noise, a plague passed on by carriers and bosses, bleeding cuts, and rising again as
+  one of them when an infection kills you.
+- Fourteen mobs, including five special infected that warn before their big move: the Lurker's pounce, the
+  Shellback's charge, the Shortfuse's fuse, the Gobber's acid and the Wrecker's thrown rubble. A pale screamer can
+  call the whole street.
+- A horde every seventh night, with a guarded supply crate at dawn for those who fought.
+- Towns, roadside buildings and spore colonies, the irradiated Scorched Earth biome and its two bosses.
+- Armour, hazmat suit, camouflage, exoskeleton, a battery flashlight, traps, medicine and blueprint weapons. The
+  infected now spawn wearing armour sets that fit their bodies.
+- A field manual that teaches each mechanic the first time you meet it.
+- English, Spanish and Russian.

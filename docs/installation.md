@@ -1,45 +1,26 @@
 # Installation
 
-## What you need
+You need Minecraft Java Edition 1.21.1, NeoForge 21.1.65 or newer for 1.21.1, and Java 21 (the official launcher and
+the CurseForge app bring their own). No other mods are required.
 
-- Minecraft Java Edition 1.21.1
-- NeoForge 21.1.65 or newer for 1.21.1 (the latest 21.1.x build is recommended)
-- Java 21. The official Minecraft launcher, the CurseForge app and the Modrinth app all bring their own.
+## On your computer
 
-Extreme Outbreak needs no other mods.
-
-## With the CurseForge app
-
-1. Create a profile for Minecraft 1.21.1 with NeoForge.
-2. Search for Extreme Outbreak in the profile's mod browser and install it.
-3. Play.
-
-## By hand
-
-1. Install NeoForge for 1.21.1 from [neoforged.net](https://neoforged.net/).
+1. Install NeoForge for 1.21.1 from [neoforged.net](https://neoforged.net/), or create a 1.21.1 NeoForge profile in
+   your launcher.
 2. Download the Extreme Outbreak `.jar` from the [Files tab on CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files).
-3. Put it in the `mods` folder of your game directory (`.minecraft/mods` with the official launcher).
-4. Start the game with the NeoForge profile.
+   Alpha versions don't show up in the CurseForge app's search, so take it from the website.
+3. Put it in the `mods` folder of that profile (`.minecraft/mods` with the official launcher) and start the game.
 
 ## On a server
 
-The mod has to be installed on the server and on every player's client, with the same version on both.
+Install the NeoForge server for 1.21.1 and put the same `.jar` in its `mods` folder. Every player needs the same
+version on their client. The settings appear in `world/serverconfig/extreme_outbreak-server.toml` after the first
+start; each one has a comment explaining it.
 
-1. Install the NeoForge server for 1.21.1.
-2. Put the same Extreme Outbreak `.jar` in the server's `mods` folder.
-3. Start the server once. Its settings appear in `world/serverconfig/extreme_outbreak-server.toml`
-   (see [Configuration](configuration.md)).
+## Worlds and updates
 
-## Starting a world
+Use a new world. The mod's biome and buildings only generate in chunks that haven't been generated yet.
 
-Use a new world. The mod adds a biome and its own buildings, and those only generate in chunks that haven't been
-generated yet. In an older world they appear only in parts of the map nobody has visited.
-
-If your world was made with Dead Out or with a version of this mod older than 0.3.0, read the
-[FAQ](faq.md#can-i-keep-my-dead-out-world) first.
-
-## Updating
-
-Replace the old `.jar` in `mods` with the new one; keep only one Extreme Outbreak file there. Back up your world before
-updating: while the mod is in alpha, a new version can change things a world depends on. The [changelog](../CHANGELOG.md)
-says when one does.
+To update, replace the old `.jar` with the new one and keep only one Extreme Outbreak file in `mods`. Back up your
+world first: while the mod is in alpha, a version can change things a world depends on, and the
+[changelog](../CHANGELOG.md) says when one does.

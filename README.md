@@ -2,39 +2,30 @@
 
 # Extreme Outbreak
 
-A zombie survival mod for Minecraft 1.21.1 on NeoForge. The infected come to noise, bites carry a hidden
-infection that can kill you days later, and every seventh night a horde comes for your base. Between the hordes you
-scavenge abandoned towns, follow radio signals to military crates and put together a hazmat suit good enough to walk
-into an irradiated wasteland.
+A zombie survival mod for Minecraft 1.21.1 on NeoForge. The infected come to noise, plague carriers can infect you,
+and every seventh night a horde comes for your base. Between hordes you scavenge towns, follow radio signals to
+military crates and gear up for an irradiated wasteland.
 
-**Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak). Official files are published only there.
+Download it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files), the only place
+official files are published. This repository holds the documentation and the issue tracker; the source code is
+private.
 
-This repository is the mod's public help desk: documentation, bug reports, suggestions and compatibility reports.
-The mod's source code is not public.
+## Features
 
-## What the mod adds
-
-- Fourteen mobs, each with one job. Shufflers are the common infected. Wreckers break doors, Gobbers spit acid from
-  range, Lurkers can't be seen in the dark, Shortfuses blow up close by. Two bosses, the Hivehead and the Broodknot,
-  live in the wasteland. Some of the living are on your side and some are not.
-- Wounds and a hidden infection. A hit can be a scratch, a laceration or a bite. An infection gives no icon and no
-  message: you find out from how you feel over the next two or three days. An experimental serum cures it before the
-  fever starts. If it kills you, you get back up as an infected wearing your gear.
-- Noise. Sprinting, a torch in the dark, loud weapons, bells, jukeboxes and explosions all draw the infected.
-  Crouching and quiet weapons don't. Ring a bell and walk away, and a street empties toward it.
-- Horde nights. Every seventh night the infected come in growing waves. Survive until dawn and a guarded supply
-  crate lands nearby. Every third horde night brings a boss.
-- Encounters. Herds cross the country, a helicopter draws every infected nearby and drops a crate, and marauders
-  turn up demanding four items from you.
-- Towns and ruins. Towns grow along streets with traffic lights, wrecked cars and military checkpoints. Every
-  building comes in intact, barricaded and collapsed versions.
-- Scorched Earth. An irradiated biome with three levels of fallout. Only a full hazmat suit keeps all of it out,
-  and its filters run down.
-- Spore colonies. Many buildings have a colony core that seals their loot until you kill the infected it sends.
-- Keycards, crates and blueprints. Military and CORE crates need keycards and set off an alarm when opened.
-  Blueprints wear out after four crafts.
-
-The full list is on the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak), and every mechanic is explained in the [docs](docs/).
+- The infected stand idle until noise calls them: sprinting, a light in the dark, loud weapons, breaking blocks.
+  Crouching and quiet weapons make none.
+- Any infected can make you bleed. Plague carriers and bosses fill a plague bar, and a full bar starts an infection
+  that kills in two or three days unless a serum cures it before the fever. Die infected and you rise as one of
+  them, carrying your gear.
+- Fourteen mobs: common infected, five special infected that warn before their big move, soldiers, marauders and two
+  bosses.
+- Horde nights: waves every 90 seconds from dusk to dawn, then a guarded supply crate for those who fought.
+- Houses, shops, checkpoints and towns along the roads, many held by a spore colony that seals the loot until you
+  clear it.
+- Scorched Earth, an irradiated biome with fallout, uranium and the bosses.
+- Armour, hazmat and camouflage suits, an exoskeleton, a flashlight, night vision, traps, medicine and blueprint
+  weapons.
+- English, Spanish and Russian.
 
 ## Screenshots
 
@@ -51,36 +42,21 @@ The full list is on the [CurseForge page](https://www.curseforge.com/minecraft/m
 
 ## Requirements
 
-| | |
-|---|---|
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.65 or newer |
-| Java | 21 |
-| Installed on | Client and server |
-| Required mods | None |
-| Optional mods | [Timeless and Classics Zero](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) 1.1.8+ (gunshots count as noise) |
+Minecraft 1.21.1, NeoForge 21.1.65 or newer and Java 21, on the client and the server. No other mods are required.
+See [installation](docs/installation.md), the [FAQ](docs/faq.md) and the [changelog](CHANGELOG.md).
 
-## Documentation
-
-- [Installation](docs/installation.md)
-- [Gameplay guide](docs/gameplay.md)
-- [Configuration](docs/configuration.md)
-- [Compatibility](docs/compatibility.md)
-- [FAQ](docs/faq.md)
-- [Changelog](CHANGELOG.md)
-
-## Reporting problems and ideas
+## Bugs and ideas
 
 - [Report a bug or a crash](../../issues/new?template=bug_report.yml)
-- [Suggest a feature](../../issues/new?template=feature_request.yml)
 - [Report a conflict with another mod](../../issues/new?template=compatibility_issue.yml)
+- [Suggest a feature](../../issues/new?template=feature_request.yml)
 
-Before opening an issue, search the [existing ones](../../issues?q=is%3Aissue). [SUPPORT.md](SUPPORT.md) explains what
-makes a report easy to act on.
+A report is easiest to act on with the exact mod, Minecraft and NeoForge versions, steps that make it happen again,
+and the crash report or `logs/latest.log` uploaded to [mclo.gs](https://mclo.gs/). Logs can hold your username and
+server addresses: check them before posting.
 
 ## Credits and license
 
-Extreme Outbreak is made by PyroPlayTwitch. All rights reserved. Please download the mod from CurseForge and don't
-re-upload its files elsewhere.
-
-The text and images in this repository belong to the same author and are covered by the same terms.
+Made by PyroPlayTwitch. Inspired by [Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) by
+DinosaurDoctorous. All rights reserved: download the mod from CurseForge and don't re-upload its files elsewhere. The
+text and images in this repository are covered by the same terms.
