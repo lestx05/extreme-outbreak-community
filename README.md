@@ -43,7 +43,8 @@ private.
 ## Requirements
 
 Minecraft 1.21.1, NeoForge 21.1.65 or newer and Java 21, on the client and the server. No other mods are required.
-See [installation](docs/installation.md), the [FAQ](docs/faq.md) and the [changelog](CHANGELOG.md).
+See [installation](docs/installation.md), [configuration](docs/configuration.md), the [FAQ](docs/faq.md) and the
+[changelog](CHANGELOG.md).
 
 ## Bugs and ideas
 

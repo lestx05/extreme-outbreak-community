@@ -15,7 +15,7 @@ the CurseForge app bring their own). No other mods are required.
 
 Install the NeoForge server for 1.21.1 and put the same `.jar` in its `mods` folder. Every player needs the same
 version on their client. The settings appear in `world/serverconfig/extreme_outbreak-server.toml` after the first
-start; each one has a comment explaining it.
+start; each one has a comment explaining it, and [configuration](configuration.md) lists them all.
 
 ## Worlds and updates
 
