@@ -14,24 +14,24 @@ The mod's source code is not public.
 
 ## What the mod adds
 
-- **Fourteen mobs, each with one job.** Shufflers are the common infected. Wreckers break doors, Gobbers spit acid from
+- Fourteen mobs, each with one job. Shufflers are the common infected. Wreckers break doors, Gobbers spit acid from
   range, Lurkers can't be seen in the dark, Shortfuses blow up close by. Two bosses, the Hivehead and the Broodknot,
   live in the wasteland. Some of the living are on your side and some are not.
-- **Wounds and a hidden infection.** A hit can be a scratch, a laceration or a bite. An infection gives no icon and no
+- Wounds and a hidden infection. A hit can be a scratch, a laceration or a bite. An infection gives no icon and no
   message: you find out from how you feel over the next two or three days. An experimental serum cures it before the
   fever starts. If it kills you, you get back up as an infected wearing your gear.
-- **Noise.** Sprinting, a torch in the dark, loud weapons, bells, jukeboxes and explosions all draw the infected.
+- Noise. Sprinting, a torch in the dark, loud weapons, bells, jukeboxes and explosions all draw the infected.
   Crouching and quiet weapons don't. Ring a bell and walk away, and a street empties toward it.
-- **Horde nights.** Every seventh night the infected come in growing waves. Survive until dawn and a guarded supply
+- Horde nights. Every seventh night the infected come in growing waves. Survive until dawn and a guarded supply
   crate lands nearby. Every third horde night brings a boss.
-- **Encounters.** Herds cross the country, a helicopter draws every infected nearby and drops a crate, and marauders
+- Encounters. Herds cross the country, a helicopter draws every infected nearby and drops a crate, and marauders
   turn up demanding four items from you.
-- **Towns and ruins.** Towns grow along streets with traffic lights, wrecked cars and military checkpoints. Every
+- Towns and ruins. Towns grow along streets with traffic lights, wrecked cars and military checkpoints. Every
   building comes in intact, barricaded and collapsed versions.
-- **Scorched Earth.** An irradiated biome with three levels of fallout. Only a full hazmat suit keeps all of it out,
+- Scorched Earth. An irradiated biome with three levels of fallout. Only a full hazmat suit keeps all of it out,
   and its filters run down.
-- **Spore colonies.** Many buildings have a colony core that seals their loot until you kill the infected it sends.
-- **Keycards, crates and blueprints.** Military and CORE crates need keycards and set off an alarm when opened.
+- Spore colonies. Many buildings have a colony core that seals their loot until you kill the infected it sends.
+- Keycards, crates and blueprints. Military and CORE crates need keycards and set off an alarm when opened.
   Blueprints wear out after four crafts.
 
 The full list is on the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak), and every mechanic is explained in the [docs](docs/).
