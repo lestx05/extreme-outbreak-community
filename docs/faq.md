@@ -48,8 +48,8 @@ original mod a required dependency. The [community permissions](../LICENSE.md) h
 
 ## Was it made with AI?
 
-Mostly, yes. I built most of the mod with help from AI agents, mainly Claude Code. They wrote most of the code and much
-of the art from my direction, and helped with these pages. I decide what goes in.
+Mostly, yes. I built most of the mod with help from AI agents, mainly Claude Code. They wrote most of the code and made
+most of the art and sounds from my direction, and helped with these pages. I decide what goes in.
 
 ## Can I help with art or sounds?
 

@@ -35,8 +35,8 @@ own words. If someone got there first, add a 👍 to their post.
 ## How it's made
 
 I'm lestx, and I built most of Extreme Outbreak with help from AI agents, mainly Claude Code. They wrote most of the
-code and much of the art from my direction, and they helped write these pages too. I decide what the mod should be, what
-goes in and when a version comes out.
+code and made most of the art and sounds from my direction, and they helped write these pages too. I decide what the mod
+should be, what goes in and when a version comes out.
 
 I'd love to have more work by real artists in it. If you make textures, models, animations, sounds or anything else that
 could fit, [come and say hi](CONTRIBUTING.md#art-and-sound). It's a passion project made with its community, so
