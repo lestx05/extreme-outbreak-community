@@ -1,63 +1,38 @@
-<p align="center"><img src="assets/branding/icon.png" alt="Extreme Outbreak icon" width="128"></p>
+<p align="center"><img src="assets/branding/banner.jpg" alt="Extreme Outbreak: three infected stand in a town street at nightfall" width="100%"></p>
 
 # Extreme Outbreak
 
-A zombie survival mod for Minecraft 1.21.1 on NeoForge. The infected come to noise, plague carriers can infect you,
-and every seventh night a horde comes for your base. Between hordes you scavenge towns, follow radio signals to
-military crates and gear up for an irradiated wasteland.
+A zombie survival mod for Minecraft 1.21.1 on NeoForge. The infected come to noise, and every seventh night a horde
+comes for your base. It is in alpha, so your reports and ideas still change it.
 
-Download it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files), the only place
-official files are published. This repository holds the documentation and the issue tracker; the source code is
-private.
+**[Download it from CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files)** or
+[see the features and screenshots](docs/features.md).
 
-## Features
+## Report a problem or share an idea
 
-- The infected stand idle until noise calls them: sprinting, a light in the dark, loud weapons, breaking blocks.
-  Crouching and quiet weapons make none.
-- Any infected can make you bleed. Plague carriers and bosses fill a plague bar, and a full bar starts an infection
-  that kills in two or three days unless a serum cures it before the fever. Die infected and you rise as one of
-  them, carrying your gear.
-- Fourteen mobs: common infected, five special infected that warn before their big move, soldiers, marauders and two
-  bosses.
-- Horde nights: waves every 90 seconds from dusk to dawn, then a guarded supply crate for those who fought.
-- Houses, shops, checkpoints and towns along the roads, many held by a spore colony that seals the loot until you
-  clear it.
-- Scorched Earth, an irradiated biome with fallout, uranium and the bosses.
-- Armour, hazmat and camouflage suits, an exoskeleton, a flashlight, night vision, traps, medicine and blueprint
-  weapons.
-- English, Spanish and Russian.
-
-## Screenshots
-
-| | |
+| Tell me about it | See what is already here |
 |---|---|
-| ![A town street at dusk](assets/screenshots/town-street-dusk.png) | ![Nightfall at the crossroads](assets/screenshots/crossroads-at-nightfall.png) |
-| A town street at dusk | Nightfall at the crossroads |
-| ![The Hivehead outside its lair](assets/screenshots/hivehead-lair.png) | ![The Broodknot at its nest](assets/screenshots/broodknot-nest.png) |
-| The Hivehead outside its lair in Scorched Earth | The Broodknot at its nest |
-| ![An overgrown house](assets/screenshots/overgrown-house.png) | ![The containment complex](assets/screenshots/containment-complex.png) |
-| Shufflers and a Lurker at an overgrown house | The containment complex |
-| ![Radiation in a hot zone](assets/screenshots/radiation-hud.png) | |
-| Radiation near a CORE cache: green hearts and the dose gauge | |
+| [Report a bug or crash](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=bug_report.yml) | [Known bugs](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Abug) |
+| [Report a mod conflict](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=compatibility_issue.yml) | [Compatibility issues](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Acompatibility) |
+| [Suggest a feature](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=feature_request.yml) | [Popular suggestions](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Aenhancement%20sort%3Areactions-%2B1-desc) |
+| [New to GitHub? Start here](CONTRIBUTING.md) | [Fixed in the next release](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Afixed-in-next-release) |
 
-## Requirements
+Anyone can read the lists. Posting needs a free GitHub account, but no technical knowledge: say what happened in your
+own words. If someone got there first, add a 👍 to their post.
 
-Minecraft 1.21.1, NeoForge 21.1.65 or newer and Java 21, on the client and the server. No other mods are required.
-See [installation](docs/installation.md), [configuration](docs/configuration.md), the [FAQ](docs/faq.md) and the
-[changelog](CHANGELOG.md).
+**En español:** puedes escribir en español. Lee [cómo participar](CONTRIBUTING.md#en-español).
 
-## Bugs and ideas
+## Player guides
 
-- [Report a bug or a crash](../../issues/new?template=bug_report.yml)
-- [Report a conflict with another mod](../../issues/new?template=compatibility_issue.yml)
-- [Suggest a feature](../../issues/new?template=feature_request.yml)
-
-A report is easiest to act on with the exact mod, Minecraft and NeoForge versions, steps that make it happen again,
-and the crash report or `logs/latest.log` uploaded to [mclo.gs](https://mclo.gs/). Logs can hold your username and
-server addresses: check them before posting.
+- [Installation](docs/installation.md): requirements, single player, servers and updates
+- [Configuration](docs/configuration.md): every setting, with its default
+- [FAQ](docs/faq.md): infection, sealed crates, slow crops, other mods
+- [Changelog](CHANGELOG.md): what changed in each version
 
 ## Credits and license
 
 Made by PyroPlayTwitch. Inspired by [Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) by
-DinosaurDoctorous. All rights reserved: download the mod from CurseForge and don't re-upload its files elsewhere. The
-text and images in this repository are covered by the same terms.
+DinosaurDoctorous.
+
+All rights reserved. Official files are only on CurseForge; please don't re-upload them. The mod's source code is
+private, and the text and images in this repository are covered by the same terms.

@@ -6,7 +6,7 @@ All settings are per world and live in one file:
 - Server: `world/serverconfig/extreme_outbreak-server.toml`
 
 The file is created the first time the world loads. Close the world or stop the server, edit the file, then start it
-again. A value outside its range is put back to the default when the world loads.
+again. When the world loads, a number outside its range is moved to the nearest limit.
 
 To give every new world your own settings, copy the edited file into the `defaultconfigs` folder next to `mods`. Worlds
 that already have their own file keep it.
