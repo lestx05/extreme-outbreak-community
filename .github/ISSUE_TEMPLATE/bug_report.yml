@@ -1,86 +1,63 @@
-name: Bug report
-description: Something in Extreme Outbreak doesn't work, or the game crashes.
+name: Report a bug or crash
+description: Something doesn't work, or the game crashes. · Algo no funciona o el juego se cierra.
 labels: ["bug", "needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting. Please [search existing issues](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue) first.
-        Logs can contain your username, file paths and server addresses: check them before posting.
+        Is it already in the [known bugs](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Abug)? Add a 👍 there instead. For the title, a few words are enough: "Radio crashes the game".
+
+        **Español:** puedes responder en español. Solo son obligatorias las preguntas con asterisco.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? · ¿Qué pasó?
+      description: Say it in your own words. If it isn't obvious, add what you expected instead.
+      placeholder: I placed a radio in a gas station and used it. The game froze and closed.
+    validations:
+      required: true
   - type: input
     id: mod-version
     attributes:
-      label: Extreme Outbreak version
-      description: The version in the file name, for example 0.3.23.
+      label: Extreme Outbreak version · Versión del mod
+      description: It is in the name of the mod's file and in the game's Mods menu. If you can't find it, write "not sure".
       placeholder: 0.3.23
-    validations:
-      required: true
-  - type: input
-    id: neoforge-version
-    attributes:
-      label: NeoForge version
-      placeholder: 21.1.250
-    validations:
-      required: true
-  - type: dropdown
-    id: minecraft-version
-    attributes:
-      label: Minecraft version
-      options:
-        - "1.21.1"
     validations:
       required: true
   - type: dropdown
     id: environment
     attributes:
-      label: Where does it happen?
+      label: Where were you playing? · ¿Dónde jugabas?
       options:
-        - Single player
-        - Dedicated server
-        - LAN or open-to-LAN world
-    validations:
-      required: true
-  - type: textarea
-    id: description
-    attributes:
-      label: What happened
-      description: A short description of the problem.
-    validations:
-      required: true
+        - Single player · Un jugador
+        - A friend's world (LAN) · El mundo de un amigo (LAN)
+        - A server · Un servidor
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
-      description: Starting from a new world if you can.
+      label: How can I make it happen too? · ¿Cómo se repite?
+      description: Skip this if it happened once and you don't know why.
       placeholder: |
-        1. Create a new survival world
-        2. ...
-        3. ...
-    validations:
-      required: true
-  - type: textarea
-    id: expected
+        1. Place a radio
+        2. Use it at night
+        3. The game closes
+  - type: upload
+    id: log
     attributes:
-      label: What you expected to happen
-    validations:
-      required: true
-  - type: textarea
-    id: logs
-    attributes:
-      label: Crash report or log
+      label: Crash report or log · Informe de error o registro
       description: |
-        Upload `crash-reports/crash-....txt` or `logs/latest.log` to [mclo.gs](https://mclo.gs/) and paste the link.
-        Remove anything private from it first.
-      placeholder: https://mclo.gs/...
-  - type: textarea
+        The newest file in `crash-reports`, or `latest.log` in the `logs` folder. [Where to find them](https://github.com/lestx05/extreme-outbreak-community/blob/main/CONTRIBUTING.md#finding-the-log).
+        This post is public: remove your username, server addresses and anything else private from the file first.
+    validations:
+      accept: ".txt,.log,.gz,.zip"
+  - type: upload
     id: screenshots
     attributes:
-      label: Screenshots or video
-      description: Drag images or a video here if they help.
-  - type: textarea
-    id: mods
-    attributes:
-      label: Other mods installed
-      description: A list of your other mods, or "none". A modpack name and version is fine too.
+      label: Screenshots or video · Capturas o vídeo
     validations:
-      required: true
+      accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4,.mov,.webm"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Other mods and anything else · Otros mods y más detalles
+      description: Your modpack or other mods, shaders, or a link to a log. You can skip the mod list if you added a log.

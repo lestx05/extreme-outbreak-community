@@ -1,67 +1,57 @@
-name: Compatibility report
-description: Extreme Outbreak misbehaves or crashes together with another mod.
+name: Report a mod conflict
+description: Something breaks when another mod is installed. · Algo falla al usar otro mod.
 labels: ["compatibility", "needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        The most useful report comes from a new instance with only NeoForge, Extreme Outbreak and the other mod.
-        Logs can contain your username, file paths and server addresses: check them before posting.
+        Is it already in the [compatibility issues](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Acompatibility)? Add a 👍 there instead. For the title, the name of the other mod and a few words are enough.
+
+        **Español:** puedes responder en español. Solo son obligatorias las preguntas con asterisco.
   - type: textarea
     id: other-mods
     attributes:
-      label: Conflicting mods
-      description: Name and exact version of each mod involved.
-      placeholder: |
-        Some Mod 2.3.1
-    validations:
-      required: true
-  - type: input
-    id: mod-version
-    attributes:
-      label: Extreme Outbreak version
-      placeholder: 0.3.23
-    validations:
-      required: true
-  - type: input
-    id: neoforge-version
-    attributes:
-      label: NeoForge version
-      placeholder: 21.1.250
-    validations:
-      required: true
-  - type: dropdown
-    id: minecraft-version
-    attributes:
-      label: Minecraft version
-      options:
-        - "1.21.1"
-    validations:
-      required: true
-  - type: dropdown
-    id: minimal
-    attributes:
-      label: Did you test with only these mods?
-      options:
-        - Yes, it happens with only NeoForge, Extreme Outbreak and the mods above
-        - No, only in my full mod list or modpack
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to reproduce
+      label: Which mod or modpack? · ¿Qué mod o modpack?
+      description: Add the version if you know it.
+      placeholder: Some Mod 2.3.1
     validations:
       required: true
   - type: textarea
     id: observed
     attributes:
-      label: What happens
+      label: What happens? · ¿Qué pasa?
+      description: What goes wrong, and what you were doing when it did.
+      placeholder: The flashlight turns on, but the screen goes black until I turn it off.
     validations:
       required: true
-  - type: textarea
-    id: logs
+  - type: input
+    id: mod-version
     attributes:
-      label: Crash report or log
-      description: Upload it to [mclo.gs](https://mclo.gs/) and paste the link.
-      placeholder: https://mclo.gs/...
+      label: Extreme Outbreak version · Versión del mod
+      description: It is in the name of the mod's file and in the game's Mods menu. If you can't find it, write "not sure".
+      placeholder: 0.3.23
+    validations:
+      required: true
+  - type: dropdown
+    id: minimal
+    attributes:
+      label: Did you try with only these mods? · ¿Probaste solo con estos mods?
+      description: You don't have to, but it shows which mod is involved.
+      options:
+        - It still happens with only these mods · Sigue pasando solo con estos mods
+        - It stops with only these mods · Deja de pasar solo con estos mods
+        - I haven't tried · No lo he probado
+  - type: upload
+    id: log
+    attributes:
+      label: Crash report or log · Informe de error o registro
+      description: |
+        The newest file in `crash-reports`, or `latest.log` in the `logs` folder. [Where to find them](https://github.com/lestx05/extreme-outbreak-community/blob/main/CONTRIBUTING.md#finding-the-log).
+        This post is public: remove your username, server addresses and anything else private from the file first.
+    validations:
+      accept: ".txt,.log,.gz,.zip"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else? · ¿Algo más?
+      description: Screenshots, a link to a log, or other details. You can drag images here.
