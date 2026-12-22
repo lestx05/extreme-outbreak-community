@@ -62,10 +62,25 @@ Labels show where each post stands:
 A post closes when its fix is on CurseForge, or with `duplicate` or `wontfix` and a short reason. The
 [changelog](CHANGELOG.md) lists what each version changed.
 
+## Art and sound
+
+If you make textures, models, animations, sounds or other assets, I'd be happy to see them, and you don't need to have
+worked on a mod before. [Tell me what you'd like to make](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=art_contribution.yml),
+and show me an example if you have one. It's best to ask before you spend hours on something, because I may already be
+working on it.
+
+Extreme Outbreak is a passion project made with its community. Contributions are voluntary and unpaid. If I use your
+work, I credit you by the name you choose. It stays yours, and you give me permission to use it, edit it and distribute
+it as part of the mod and its official pages. Send only work that is yours or that you're allowed to share, and tell me
+if you used AI tools for it.
+
+You can also publish your own addon or pack separately. The [community permissions](LICENSE.md) explain how.
+
 ## Other ways to help
 
-Corrections to these guides are welcome as pull requests. The mod's source code is private, so code can't be
-contributed here. To translate the mod into another language, suggest it as a feature first.
+Corrections to these guides are welcome as pull requests, under the same [terms](LICENSE.md#if-you-contribute). The
+mod's source code is private, so code can't be contributed here. To translate the mod into another language, suggest it
+as a feature first.
 
 Be kind to each other. Abusive posts are removed. For problems that could harm a server or its players, follow the
 [security page](SECURITY.md) instead of posting in public.
@@ -92,3 +107,16 @@ Puedes leer todo sin cuenta. Para publicar, reaccionar o recibir avisos necesita
 
 Etiquetas: `needs-triage` (sin revisar), `needs-information` (falta un dato tuyo), `confirmed` (error comprobado),
 `planned` (previsto, sin fecha) y `fixed-in-next-release` (listo, saldrá en la próxima versión).
+
+### Arte y sonido
+
+Si haces texturas, modelos, animaciones, sonidos u otros recursos, me encantará verlos, y no hace falta que hayas
+trabajado antes en un mod. [Cuéntame qué te gustaría hacer](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=art_contribution.yml)
+antes de dedicarle horas, por si ya estoy trabajando en ello.
+
+Extreme Outbreak es un proyecto hecho por gusto y con su comunidad. Las contribuciones son voluntarias y sin pago. Si
+uso tu trabajo, apareces en los créditos con el nombre que elijas. Sigue siendo tuyo, y me das permiso para usarlo,
+editarlo y distribuirlo como parte del mod y sus páginas oficiales. Envía solo trabajo tuyo o que puedas compartir, y
+dime si usaste herramientas de IA.
+
+También puedes publicar tu propio addon o paquete por separado: lee los [permisos](LICENSE.md#en-español).

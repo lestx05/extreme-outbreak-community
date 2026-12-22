@@ -1,0 +1,42 @@
+name: Offer art, models or sound
+description: Textures, models, animations, sounds or other assets for the mod. · Texturas, modelos, animaciones, sonidos u otros recursos para el mod.
+labels: ["art", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for wanting to help! Extreme Outbreak is a passion project, so contributions are voluntary and unpaid. If I use your work, you get credit. You don't need experience with other mods. [How contributions work](https://github.com/lestx05/extreme-outbreak-community/blob/main/CONTRIBUTING.md#art-and-sound).
+
+        **Español:** puedes escribir en español. Las contribuciones son voluntarias y sin pago, y si uso tu trabajo tendrás tu crédito.
+  - type: textarea
+    id: offer
+    attributes:
+      label: What would you like to make? · ¿Qué te gustaría hacer?
+      description: Something you have already made, or what you enjoy making.
+      placeholder: I'd like to redraw the medicine icons.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples of your work · Ejemplos de tu trabajo
+      description: Links or images. You can drag files here. This post is public, so share a preview if you don't want everyone to have the full file.
+  - type: input
+    id: credit
+    attributes:
+      label: How should I credit you? · ¿Cómo quieres aparecer en los créditos?
+      description: A name, and a link if you want one.
+  - type: input
+    id: ai
+    attributes:
+      label: Did you use AI tools for it? · ¿Usaste herramientas de IA?
+      description: Say which and for what. Some sites ask me to tell players.
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission · Permiso
+      options:
+        - label: This is my own work, or I have permission to share it. · Es mi propio trabajo o tengo permiso para compartirlo.
+          required: true
+        - label: It stays mine, and lestx may use, edit and distribute it as part of Extreme Outbreak and its official pages. · Sigue siendo mío, y lestx puede usarlo, editarlo y distribuirlo como parte de Extreme Outbreak y sus páginas oficiales.
+          required: true

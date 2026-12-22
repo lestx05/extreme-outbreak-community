@@ -3,7 +3,7 @@
 # Extreme Outbreak
 
 A zombie survival mod for Minecraft 1.21.1 on NeoForge. The infected come to noise, and every seventh night a horde
-comes for your base. It is in alpha, so your reports and ideas still change it.
+comes for your base. It is still in alpha, so expect bugs and balance changes.
 
 **[Download it from CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files)** or
 [see the features and screenshots](docs/features.md).
@@ -15,12 +15,14 @@ comes for your base. It is in alpha, so your reports and ideas still change it.
 | [Report a bug or crash](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=bug_report.yml) | [Known bugs](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Abug) |
 | [Report a mod conflict](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=compatibility_issue.yml) | [Compatibility issues](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Acompatibility) |
 | [Suggest a feature](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=feature_request.yml) | [Popular suggestions](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Aenhancement%20sort%3Areactions-%2B1-desc) |
+| [Offer art, models or sound](https://github.com/lestx05/extreme-outbreak-community/issues/new?template=art_contribution.yml) | [How contributions work](CONTRIBUTING.md#art-and-sound) |
 | [New to GitHub? Start here](CONTRIBUTING.md) | [Fixed in the next release](https://github.com/lestx05/extreme-outbreak-community/issues?q=is%3Aissue%20is%3Aopen%20label%3Afixed-in-next-release) |
 
 Anyone can read the lists. Posting needs a free GitHub account, but no technical knowledge: say what happened in your
 own words. If someone got there first, add a 👍 to their post.
 
-**En español:** puedes escribir en español. Lee [cómo participar](CONTRIBUTING.md#en-español).
+**En español:** puedes escribir en español. Lee [cómo participar](CONTRIBUTING.md#en-español) y
+[qué puedes crear y compartir](LICENSE.md#en-español).
 
 ## Player guides
 
@@ -29,10 +31,29 @@ own words. If someone got there first, add a 👍 to their post.
 - [FAQ](docs/faq.md): infection, sealed crates, slow crops, other mods
 - [Changelog](CHANGELOG.md): what changed in each version
 
-## Credits and license
+## How it's made
 
-Made by [lestx](https://www.curseforge.com/members/lestx). Inspired by [Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) by
-DinosaurDoctorous.
+I'm lestx, and I built most of Extreme Outbreak with help from AI agents, mainly Claude Code. They wrote most of the
+code and much of the art from my direction, and they helped write these pages too. I decide what the mod should be, what
+goes in and when a version comes out.
 
-All rights reserved. Official files are only on CurseForge; please don't re-upload them. The mod's source code is
-private, and the text and images in this repository are covered by the same terms.
+I'd love to have more work by real artists in it. If you make textures, models, animations, sounds or anything else that
+could fit, [come and say hi](CONTRIBUTING.md#art-and-sound). It's a passion project made with its community, so
+contributions are voluntary and unpaid, and everyone whose work goes in gets credit.
+
+## Community permissions
+
+You're welcome to make and share free addons, resource packs, datapacks, textures, models, animations and sounds for
+Extreme Outbreak. Publish them as separate downloads, credit lestx, link to the
+[official project](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak), and set the original mod as a required
+dependency wherever you can.
+
+Modpacks are fine too, if they download the mod from its official page. Please don't modify, fork, re-upload, repackage
+or sell the mod, or share its original code and assets. The [license notice](LICENSE.md) has the details.
+
+## Credits
+
+Made by [lestx](https://www.curseforge.com/members/lestx). Inspired by
+[Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) by DinosaurDoctorous.
+
+All rights reserved. The only official downloads are on CurseForge, and the mod's source code is private.
