@@ -1,8 +1,5 @@
 # Installation
 
-There is no file to download right now. These steps are for the next alpha, which will be on the
-[CurseForge page](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak).
-
 You need Minecraft Java Edition 1.21.1, NeoForge 21.1.65 or newer for 1.21.1, and Java 21 (the official launcher and
 the CurseForge app bring their own). No other mods are required.
 

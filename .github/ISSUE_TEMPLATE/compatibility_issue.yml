@@ -29,7 +29,7 @@ body:
     attributes:
       label: Extreme Outbreak version · Versión del mod
       description: It is in the name of the mod's file and in the game's Mods menu. If you can't find it, write "not sure".
-      placeholder: 0.3.23
+      placeholder: 0.3.24
     validations:
       required: true
   - type: dropdown

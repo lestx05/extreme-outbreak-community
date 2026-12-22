@@ -5,9 +5,8 @@
 A zombie survival mod for Minecraft 1.21.1 on NeoForge. The infected come to noise, and every seventh night a horde
 comes for your base. It is still in alpha, so expect bugs and balance changes.
 
-There is no download right now: 0.3.23 is no longer available, and the next alpha isn't out yet. It will be on the
-[CurseForge page](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak). Until then, you can
-[see the features and screenshots](docs/features.md).
+The latest version is 0.3.24. [Download it from CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files/all?showAlphaFiles=show),
+follow the [installation guide](docs/installation.md), or [see the features and screenshots](docs/features.md) first.
 
 ## Report a problem or share an idea
 
