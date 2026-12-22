@@ -31,7 +31,7 @@ own words. If someone got there first, add a 👍 to their post.
 
 ## Credits and license
 
-Made by PyroPlayTwitch. Inspired by [Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) by
+Made by [lestx](https://www.curseforge.com/members/lestx). Inspired by [Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) by
 DinosaurDoctorous.
 
 All rights reserved. Official files are only on CurseForge; please don't re-upload them. The mod's source code is
