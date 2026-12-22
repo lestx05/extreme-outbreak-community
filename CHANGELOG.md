@@ -1,8 +1,10 @@
 # Changelog
 
-Changes players will notice. Files are on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak/files).
+Changes players will notice. Official files are published on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extreme-outbreak).
 
 ## 0.3.23
+
+No longer available to download.
 
 First release of Extreme Outbreak for Minecraft 1.21.1 on NeoForge.
 
